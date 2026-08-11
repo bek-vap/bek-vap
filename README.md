@@ -46,5 +46,5 @@
 
 ### 📫 Contact
 
-- Telegram: [@your_username](https://t.me/your_username)
-- Email: your.email@example.com
+- Telegram: @rustamovvR7
+- Email: jafarbek.rustamov.2010@gmail.com
